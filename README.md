@@ -10,6 +10,3 @@
 [] main menu
 [] sfx
 =======
-ctrl + z to undo
-ctrl + y to redo
->>>>>>> 66332e5 (1st version)
