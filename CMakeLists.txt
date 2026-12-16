@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 cmake_minimum_required(VERSION 3.16)
+=======
+cmake_minimum_required(VERSION 3.5)
+>>>>>>> 66332e5 (1st version)
 
 set(CMAKE_CXX_STANDARD 17)
 
@@ -17,11 +21,26 @@ else()
 	add_compile_options(-mavx2 -mfma) # make sure SIMD optimizations take place, but on linux and other platforms
 endif()
 
+<<<<<<< HEAD
+=======
+# ensure raylib is built as static libraries
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "Build Raylib as static libraries" FORCE)
+
+>>>>>>> 66332e5 (1st version)
 
 
 project(mygame)
 
 
+<<<<<<< HEAD
+=======
+# add Raylib, here and other libraries as needed!
+add_subdirectory(thirdparty/raylib-5.0)
+add_subdirectory(thirdparty/imgui-docking)
+add_subdirectory(thirdparty/rlimgui)
+
+
+>>>>>>> 66332e5 (1st version)
 
 # MY_SOURCES is defined to be a list of all the source files for my game 
 # DON'T ADD THE SOURCES BY HAND, they are already added with this macro
@@ -74,8 +93,17 @@ elseif(APPLE OR UNIX) # macOS / Linux
 endif()
 
 
+<<<<<<< HEAD
 target_include_directories("${CMAKE_PROJECT_NAME}" PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src/")
 
+=======
+target_include_directories("${CMAKE_PROJECT_NAME}" PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src/gameLayer")
+target_include_directories("${CMAKE_PROJECT_NAME}" PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/src/platform")
+
+
+# Link Raylib library statically, Here you would add other libraries
+target_link_libraries("${CMAKE_PROJECT_NAME}" PRIVATE raylib_static imgui rlimgui)
+>>>>>>> 66332e5 (1st version)
 
 
 
