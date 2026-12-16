@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 - 3D stealth based game prototype in Raylib.
   
 ![demo1](images/demo1.gif)
